@@ -1,5 +1,5 @@
 Welcome to the Wissensbar Wiki!
-This is where I will talk about the code that can be found here(https://www.github.com/sankar-1776/Wissensbar). 
+This is where I will talk about the code that can be found here: https://www.github.com/sankar-1776/Wissensbar. 
 
 First things first, my name is Sankar Harikrishnan. I study at Abhaya Waldorf School, Hyderabad, India. My favorite subjects are actually Sociopolitics and Literature, but over time I have also developed a love and taste for programming. I started off with Python and I am still studying it. I also tried C++, but didn't quite fall in love with it, although I have no idea why! I am also learning HTML and related stuff like CSS and JavaScript. 
 
