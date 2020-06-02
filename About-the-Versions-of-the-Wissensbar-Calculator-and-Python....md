@@ -14,4 +14,4 @@ Of course, lots of people who like languages like C++, C#, Java, or other langua
 
 I myself am still a beginner, but I am trying to learn more and more stuff. My knowledge on Tkinter is limited, and so is my knowledge of Django - but like I said, I am studying them and improving and becoming more efficient at Programming in Python.
 
-You can download Python here: https://www.python.org
+You can download Python here: https://www.python.org/downloads/
