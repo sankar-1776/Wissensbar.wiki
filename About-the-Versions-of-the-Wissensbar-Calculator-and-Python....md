@@ -6,7 +6,7 @@ This is a pretty simple process and I hope that you will not find and difficulti
 
 I would also like to remind you that this is a Python program, and therefore, if you do not have Python installed, you will have to do so. I will put a link to the Python website at the end of this article. 
 
-Now, let me talk a bit about Python. Python was created by Guido van Rossum, a Dutch programmer who now resides in California. He is currently a part of the Python Steering Council, but plans to step down soon. You can find out more about him at https://www.gvanrossum.github.io or https://en.wikipedia.org/wiki/Guido_van_Rossum. 
+Now, let me talk a bit about Python. Python was created by Guido van Rossum, a Dutch programmer who now resides in California. He is currently a part of the Python Steering Council, but plans to step down soon. You can find out more about him at https://en.wikipedia.org/wiki/Guido_van_Rossum. 
 
 But let us stop talking about him, and talk about the language itself. Python is a programming language with a relatively simple syntax, and it is not very hard to pick up the language. This is not the only reason why it is a popular language though. Python, despite its reputed simplicity, is a very powerful language. It has several modules and, therefore, both has an extensive library and also has a lot if users. The Version of Python that is most used today is Python 3.5 and above. 
 
